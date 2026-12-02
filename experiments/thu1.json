@@ -1,0 +1,12 @@
+{
+  "note": "Gi\u1ea3 thuy\u1ebft thu1: Tr\u1ed9n th\u00eam 200 \u1ea3nh synthetic v\u00e0o \u1ea3nh th\u1eadt gi\u00fap t\u0103ng l\u01b0\u1ee3ng m\u1eabu hu\u1ea5n luy\u1ec7n v\u00e0 c\u1ea3i thi\u1ec7n \u0111\u1ed9 ch\u00ednh x\u00e1c.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 100,
+  "imgsz": 480,
+  "freeze": 10
+}

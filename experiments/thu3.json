@@ -1,0 +1,14 @@
+{
+  "note": "Gi\u1ea3 thuy\u1ebft thu3: Th\u00eam augmentation \u0111\u01a1n gi\u1ea3n l\u1eadt ngang (fliplr) gi\u00fap m\u00f4 h\u00ecnh b\u1ea5t bi\u1ebfn v\u1edbi h\u01b0\u1edbng xu\u1ea5t hi\u1ec7n c\u1ee7a v\u1eadt th\u1ec3.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 1.0
+  },
+  "offline": {},
+  "iterations": 100,
+  "imgsz": 480,
+  "freeze": 10
+}

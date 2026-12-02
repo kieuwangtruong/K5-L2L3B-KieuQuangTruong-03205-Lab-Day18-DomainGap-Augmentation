@@ -1,0 +1,15 @@
+{
+  "note": "Gi\u1ea3 thuy\u1ebft thu4: \u00c1p d\u1ee5ng augmentation n\u00e2ng cao mosaic k\u1ebft h\u1ee3p l\u1eadt ngang gi\u00fap m\u00f4 h\u00ecnh h\u1ecdc ng\u1eef c\u1ea3nh kh\u00f4ng gian ph\u1ee9c t\u1ea1p h\u01a1n.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 1.0,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 100,
+  "imgsz": 480,
+  "freeze": 10
+}

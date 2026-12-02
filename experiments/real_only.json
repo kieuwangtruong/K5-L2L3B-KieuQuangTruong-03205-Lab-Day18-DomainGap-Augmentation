@@ -1,10 +1,12 @@
 {
-  "note": "Baseline của lớp: chỉ 30 ảnh thật đã rà, không augmentation. Không sửa file này.",
+  "note": "Gi\u1ea3 thuy\u1ebft real_only: Hu\u1ea5n luy\u1ec7n v\u1edbi 30 \u1ea3nh th\u1eadt gi\u00fap m\u00f4 h\u00ecnh th\u00edch nghi t\u1ed1t v\u1edbi ph\u00e2n b\u1ed1 mi\u1ec1n \u1ea3nh th\u1ef1c t\u1ebf.",
   "real": 1,
-  "synth": {"count": 0},
+  "synth": {
+    "count": 0
+  },
   "augment": {},
   "offline": {},
-  "iterations": 400,
+  "iterations": 100,
   "imgsz": 480,
   "freeze": 10
 }

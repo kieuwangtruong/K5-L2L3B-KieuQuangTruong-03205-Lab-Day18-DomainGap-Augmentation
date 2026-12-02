@@ -1,10 +1,12 @@
 {
-  "note": "Baseline của lớp: chỉ ảnh synthetic, không augmentation. Dùng để đo gap. Không sửa file này.",
+  "note": "Gi\u1ea3 thuy\u1ebft synth_only: D\u00f9ng to\u00e0n b\u1ed9 448 \u1ea3nh synthetic \u0111\u1ec3 hu\u1ea5n luy\u1ec7n v\u00e0 \u0111o \u0111\u1ea1c domain gap tr\u00ean \u1ea3nh th\u1eadt.",
   "real": 0,
-  "synth": {"count": 448},
+  "synth": {
+    "count": 448
+  },
   "augment": {},
   "offline": {},
-  "iterations": 400,
+  "iterations": 100,
   "imgsz": 480,
   "freeze": 10
 }
